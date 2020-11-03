@@ -1,0 +1,7 @@
+# **biomisc_julia**
+collection of miscellaneous command line bioinformatic scripts written in julia for speed
+## **Depedences:**
+1. [julia](https://julialang.org/) 1.5.2 or later
+2. [FASTX](https://juliahub.com/docs/FASTX/ZwJmk/1.1.3/)
+3. [BioSequences](https://juliahub.com/docs/BioSequences/i7zyu/2.0.5/)(for the sequence_statistics folder)
+4. [BioStructures](https://juliahub.com/docs/BioStructures/l62VN/0.11.5/) for `download_pdb.jl`
