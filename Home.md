@@ -4,6 +4,6 @@ collection of miscellaneous command line bioinformatic scripts written in julia 
 1. [julia](https://julialang.org/) 1.5.2 or later
 2. [FASTX](https://juliahub.com/docs/FASTX/ZwJmk/1.1.3/)
 3. [BioSequences](https://juliahub.com/docs/BioSequences/i7zyu/2.0.5/) for the _**sequence_statistics**  and **argparse_equivalents**_ folders
-4. [BioStructures](https://juliahub.com/docs/BioStructures/l62VN/0.11.5/) for `download_pdb.jl`
+4. [BioStructures](https://juliahub.com/docs/BioStructures/l62VN/0.11.5/) for `download_pdb.jl` and `pdb_to_fasta`
 5. [ArgParse](https://argparsejl.readthedocs.io/en/latest/argparse.html#) for the _**argparse_equivalents**_ folder
 6. [Pandas](https://github.com/JuliaPy/Pandas.jl) for the _**text_manipulation**_ folder
