@@ -7,4 +7,4 @@ collection of miscellaneous command line bioinformatic scripts written in julia 
 4. [BioStructures](https://juliahub.com/docs/BioStructures/l62VN/0.11.5/) for the _**argparse_equivalents/pdb_corner**_ folder
 5. [ArgParse](https://argparsejl.readthedocs.io/en/latest/argparse.html#) for the _**argparse_equivalents**_ folder
 6. [Pandas](https://github.com/JuliaPy/Pandas.jl) for the _**text_manipulation**_ folder
-7. [Plots](https://juliahub.com/ui/Packages/Plots/ld3vC/1.9.1) for `pdb_chain_create_distance_map.jl` and `pdb_create_distance_map_between_chains.jl`
+7. [Plots](https://juliahub.com/ui/Packages/Plots/ld3vC/1.9.1) for `pdb_chain_create_distance_map.jl`,`pdb_create_distance_map_between_chains.jl`,`pdb_chain_create_contact_map.jl`&`pdb_create_contact_map_between_chains.jl`
