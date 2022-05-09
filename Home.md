@@ -10,3 +10,4 @@ collection of miscellaneous command line bioinformatic scripts written in julia 
 7. [Plots](https://juliahub.com/ui/Packages/Plots/ld3vC/1.9.1) for contact and distance map creation scripts in _**argparse_equivalents/pdb_corner**_ 
 8. [Bio3DView](https://nbviewer.jupyter.org/github/jgreener64/Bio3DView.jl/blob/master/examples/tutorial.ipynb) & [Blink](https://github.com/JuliaGizmos/Blink.jl) for `pdb_3d_chain.jl` & `pdb_3d_structure.jl` (run the scripts using `julia -i` to open a gui window with the structure)
 9. [Measures](https://github.com/JuliaGraphics/Measures.jl) for `pdb_to_ramachandran.jl` & `pdb_to_ramachandran_chain.jl`
+10. [DelimitedFiles](https://docs.julialang.org/en/v1/stdlib/DelimitedFiles/) for `extract_seqs_from_fasta.jl` & `remove_seqs_from_fasta.jl`
